@@ -23,44 +23,34 @@
 
   <main>
     <section class="form-container">
-      <h2>Crear Cuenta Ciudadana</h2>
-      <p style="margin-bottom: 1.5rem; color: var(--text-muted);">Únete a la red de monitoreo y reporte de agua en León.</p>
+      <h2>Crear Cuenta</h2>
+      <p style="margin-bottom: 1.5rem; color: var(--text-muted);">Registra tu usuario y contraseña para acceder a la plataforma.</p>
 
-      <form action="../vistas/login.html" method="GET">
+      <form id="form-registro">
         <div class="form-group">
-          <label for="nombre">Nombre Completo</label>
-          <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana María Gómez" required>
-        </div>
-
-        <div class="form-group">
-          <label for="correo-reg">Correo Electrónico</label>
-          <input type="email" id="correo-reg" name="correo" placeholder="ejemplo@correo.com" required>
-        </div>
-
-        <div class="form-group">
-          <label for="sector">Colonia / Sector de León</label>
-          <select id="sector" name="sector" required>
-            <option value="">-- Selecciona tu zona --</option>
-            <option value="centro">Centro Histórico</option>
-            <option value="jerez">Jardines de Jerez</option>
-            <option value="leon_moderno">León Moderno</option>
-            <option value="campestre">Campestre</option>
-            <option value="delta">Delta / Diez de Mayo</option>
-            <option value="otro">Otra Colonia</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label for="num-cuenta">Número de Contrato / Cuenta SAPAL (Opcional)</label>
-          <input type="text" id="num-cuenta" name="num-cuenta" placeholder="Ej. 12345678">
+          <label for="usuario-reg">Usuario</label>
+          <input type="text" id="usuario-reg" name="usuario" placeholder="Ej. maria_leon" required>
         </div>
 
         <div class="form-group">
           <label for="pass-reg">Contraseña</label>
-          <input type="password" id="pass-reg" name="password" placeholder="Mínimo 8 caracteres" minlength="8" required>
+          <input type="password" id="pass-reg" name="password" placeholder="Mínimo 4 caracteres" minlength="4" required>
         </div>
 
-        <button type="submit" class="btn btn-secondary" style="width: 100%; margin-top: 0.5rem;">Completar Registro</button>
+        <div class="form-group">
+          <label for="sector-reg">Colonia / Sector de León</label>
+          <select id="sector-reg" name="sector" required>
+            <option value="">-- Selecciona tu zona --</option>
+            <option value="Centro Histórico">Centro Histórico</option>
+            <option value="Jardines de Jerez">Jardines de Jerez</option>
+            <option value="León Moderno">León Moderno</option>
+            <option value="Campestre">Campestre</option>
+            <option value="Delta / Diez de Mayo">Delta / Diez de Mayo</option>
+            <option value="Otra Colonia">Otra Colonia</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">Completar Registro</button>
       </form>
 
       <p style="margin-top: 1.5rem; text-align: center; font-size: 0.9rem;">
@@ -73,5 +63,6 @@
     <p>&copy; 2026 EcoLeón - Universidad Tecnológica de León</p>
   </footer>
 
+  <script src="../js/main.js"></script>
 </body>
 </html>
